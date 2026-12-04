@@ -14,8 +14,11 @@ Carrusel para el canal de Instagram de **Linux desde cero**.
 | Slave (secondary) | ns2.ejemplo.lan | 192.168.1.11 |
 | Web de ejemplo | www.ejemplo.lan | 192.168.1.20 |
 
-Probado en la sintaxis de BIND 9.16 o superior (Debian 12 o posterior, en mi caso voy a utilizar Trxixie).
+Probado en la sintaxis de BIND9 en su ultima versión estable (En mi caso voy a utilizar Debian 13).
 Verifica en un laboratorio antes de usarlo en producción.
+Descarga el repositorio para poder copiar los comandos sugeridos.
+Configura una dirección IP estática en ambos servidores.
+Configura los archivos /etc/hostname /etc/hosts
 
 ## Pasos rápidos
 ```bash
