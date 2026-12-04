@@ -1,0 +1,15 @@
+; /etc/bind/zones/db.ejemplo.lan  (ns1 - master)
+$TTL 86400
+@   IN SOA ns1.ejemplo.lan. admin.ejemplo.lan. (
+        2026120301  ; serial AAAAMMDDNN (subirlo en cada cambio)
+        3600        ; refresh
+        900         ; retry
+        604800      ; expire
+        86400 )     ; TTL negativo
+
+    IN NS  ns1.ejemplo.lan.
+    IN NS  ns2.ejemplo.lan.
+
+ns1 IN A 192.168.1.10
+ns2 IN A 192.168.1.11
+www IN A 192.168.1.20

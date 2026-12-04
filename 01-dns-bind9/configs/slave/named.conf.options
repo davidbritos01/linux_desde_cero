@@ -1,0 +1,7 @@
+// /etc/bind/named.conf.options  (ns2 - slave, 192.168.1.11)
+options {
+    directory "/var/cache/bind";
+    listen-on { 192.168.1.11; };
+    allow-query { 192.168.1.0/24; };
+    recursion no;
+};

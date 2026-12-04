@@ -1,0 +1,7 @@
+// /etc/bind/named.conf.local  (ns2 - slave)
+// BIND descarga la zona solo; no hay que crear el archivo de zona.
+zone "ejemplo.lan" {
+    type secondary;
+    file "/var/cache/bind/db.ejemplo.lan";
+    primaries { 192.168.1.10; };
+};

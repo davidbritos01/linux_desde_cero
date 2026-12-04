@@ -1,0 +1,7 @@
+// /etc/bind/named.conf.local  (ns1 - master)
+zone "ejemplo.lan" {
+    type primary;
+    file "/etc/bind/zones/db.ejemplo.lan";
+    allow-transfer { 192.168.1.11; };
+    also-notify    { 192.168.1.11; };
+};
