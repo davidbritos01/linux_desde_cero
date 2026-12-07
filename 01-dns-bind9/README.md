@@ -1,4 +1,4 @@
-# 01 · DNS con BIND9 (master y slave en Debian)
+# 01 · DNS con BIND9 (primario y secundario en Debian)
 
 Carrusel para el canal de Instagram de **Linux desde cero**.
 
@@ -25,7 +25,7 @@ Configura los archivos /etc/hostname /etc/hosts
 # En ambos servidores
 sudo apt update && sudo apt install bind9 bind9-utils dnsutils
 
-# Master
+# Servidor primario
 sudo mkdir /etc/bind/zones
 sudo cp configs/primary/db.ejemplo.lan /etc/bind/zones/
 sudo cp configs/primary/named.conf.options /etc/bind/
@@ -34,7 +34,7 @@ sudo named-checkconf
 sudo named-checkzone ejemplo.lan /etc/bind/zones/db.ejemplo.lan
 sudo systemctl restart bind9
 
-# Slave
+# Servidor secundario
 sudo cp configs/secondary/named.conf.options /etc/bind/
 sudo cp configs/secondary/named.conf.local /etc/bind/
 sudo named-checkconf
