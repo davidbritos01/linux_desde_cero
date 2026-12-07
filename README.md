@@ -6,4 +6,4 @@ Cada carpeta es un tema, con sus imágenes y configuraciones.
 
 | Tema | Carpeta |
 |------|---------|
-| DNS con BIND9 (master y slave en Debian) | [01-dns-bind9](01-dns-bind9) |
+| DNS con BIND9 (primario y secundario en Debian) | [01-dns-bind9](01-dns-bind9) |
